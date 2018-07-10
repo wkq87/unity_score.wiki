@@ -1,0 +1,1 @@
+这个是unity3d里面调用iOS评分的demo，参考链接：[文档链接](https://blog.csdn.net/caohonghong123/article/details/80003287)
